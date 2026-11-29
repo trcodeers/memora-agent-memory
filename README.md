@@ -203,4 +203,4 @@ Potential public benchmarks to investigate include LongMemEval, LoCoMo, and Memo
 
 ## License
 
-Add a license before accepting external contributions. Until then, all rights are reserved by the repository owner.
+all rights are reserved by the repository owner.
