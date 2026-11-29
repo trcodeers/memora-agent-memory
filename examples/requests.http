@@ -1,0 +1,40 @@
+@baseUrl = http://localhost:8000
+
+### Health check
+GET {{baseUrl}}/health
+
+### Create a memory
+POST {{baseUrl}}/api/v1/memories
+Content-Type: application/json
+
+{
+  "content": "The user prefers concise project updates.",
+  "metadata": {
+    "source": "conversation",
+    "category": "preference"
+  }
+}
+
+### List memories
+GET {{baseUrl}}/api/v1/memories?limit=20&offset=0
+
+### Search memory content
+GET {{baseUrl}}/api/v1/memories?q=project
+
+### Get a memory (replace the ID)
+GET {{baseUrl}}/api/v1/memories/{{memoryId}}
+
+### Update a memory (replace the ID)
+PATCH {{baseUrl}}/api/v1/memories/{{memoryId}}
+Content-Type: application/json
+
+{
+  "content": "The user prefers brief project updates.",
+  "metadata": {
+    "source": "conversation",
+    "category": "preference"
+  }
+}
+
+### Delete a memory (replace the ID)
+DELETE {{baseUrl}}/api/v1/memories/{{memoryId}}
